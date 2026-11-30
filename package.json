@@ -5,10 +5,10 @@
 		"extensions/*"
 	],
 	"devDependencies": {
-		"@earendil-works/pi-coding-agent": "^1.5.2",
+		"@earendil-works/pi-coding-agent": "^1.6.1",
 		"@earendil-works/pi-tui": "^1.0.0",
 		"@sinclair/typebox": "^0.34.0",
-		"@types/bun": "^1.4.4",
+		"@types/bun": "^1.4.5",
 		"bun-types": "latest",
 		"pi-mcp-adapter": "7.0.1",
 		"pi-web-access": "0.48.0",
