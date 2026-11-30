@@ -25,7 +25,7 @@
     "@earendil-works/pi-coding-agent": "^1.5.2",
     "@earendil-works/pi-tui": "^1.0.0",
     "@sinclair/typebox": "^0.34.0",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "bun-types": "latest",
     "typebox": "^1.4.7",
     "typescript": "^7.0.2",
